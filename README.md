@@ -37,7 +37,7 @@ I'm a Software Development graduate-in-progress at Norton University, passionate
 
 ### 🚀 Featured Projects
 
-**1. ShopEase – E-Commerce Application**
+**1. OTD Store – E-commerce**
 - Flutter mobile application
 - Node.js & Express.js backend
 - PostgreSQL database
