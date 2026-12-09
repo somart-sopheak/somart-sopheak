@@ -68,7 +68,7 @@ I'm a Software Development graduate-in-progress at Norton University, passionate
 
 ### 🤝 Connect With Me
 
-- 🌐 Portfolio: [Visit My Portfolio]([https://portfolio-sopheak-2026-o51lbdgxz.vercel.app/](https://somart-sopheak-portfolio.vercel.app/))
+- 🌐 Portfolio: [Visit My Portfolio]((https://somart-sopheak-portfolio.vercel.app/))
 - 💻 GitHub: [@somart-sopheak](https://github.com/somart-sopheak)
 
 ---
