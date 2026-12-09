@@ -1,96 +1,78 @@
-<!-- Profile Header -->
-<h1 align="center">👋 Hi, I'm Somart Sopheak</h1>
-<h3 align="center">💻 Software Development Student | Web Developer | UI/UX Enthusiast</h3>
+# Hi, I'm Somart Sopheak 👋
 
-<p align="center">
-  🎯 Motivated Software Development student with strong expertise in front-end web development and UX/UI design.<br>
-  🚀 Passionate about building responsive, user-friendly interfaces using Next.js, Vue.js, and Laravel.
-</p>
+### 💻 Software Developer 
 
----
+I'm a Software Development graduate-in-progress at Norton University, passionate about building modern web and mobile applications with clean UI, practical functionality, and great user experiences.
 
-## 🧑‍💻 About Me  
-- 📍 Based in Phnom Penh, Cambodia  
-- 💻 Focus: **Web Development, UI/UX Design, Mobile Apps**  
-- 🎓 **Bachelor’s in Software Development – Norton University** (2022 – Present)  
-- 🌱 Currently learning **Next.js, Laravel, Flutter**  
-- 🔍 Seeking opportunities to contribute to innovative web projects  
+- 🎓 Studying Software Development at Norton University
+- 💼 Experience in System Rollout, Data Hygiene, and Front-End Development
+- 🌱 Currently improving my skills in Flutter, Node.js, Express.js, and PostgreSQL
+- 🎨 Interested in UI/UX Design and modern web technologies
+- 🚀 Building real-world projects and continuously learning new technologies
 
 ---
 
-## 📞 Contact  
-📱 **Phone/Telegram:** 081 82 38 65  
-📧 **Email:** [somartsopheak1@gmail.com](mailto:somartsopheak1@gmail.com)  
-📍 **Address:** St.Keo Chenda, Chrouy Changvar, Phnom Penh  
+### 🛠️ Tech Stack
+
+**Frontend**
+- HTML, CSS, JavaScript
+- Next.js, React.js, Vue.js
+- Tailwind CSS
+
+**Mobile Development**
+- Flutter, Dart
+- Firebase
+
+**Backend & Database**
+- Node.js, Express.js
+- Laravel, PHP
+- MySQL, PostgreSQL, SQL Server, SQLite
+
+**Tools & Design**
+- Git, GitHub, VS Code
+- Figma, Photoshop, Illustrator
+- Postman
 
 ---
 
-## 🎓 Education  
-- 🎓 **Serey Saophoan High School** – Graduated 2021  
-- 🎓 **Norton University** (2022 – Present) – Bachelor’s in Software Development  
-- 🎓 **Paññāsāstra University of Cambodia** (2022 – 2025) – GESL  
+### 🚀 Featured Projects
+
+**1. ShopEase – E-Commerce Application**
+- Flutter mobile application
+- Node.js & Express.js backend
+- PostgreSQL database
+- Cambodian e-commerce experience
+
+**2. Digital Document Navigator AI**
+- Laravel, Vue.js, MySQL
+- AI-powered university document navigation
+- OCR and document search functionality
+
+**3. Personal Portfolio**
+- Next.js and modern UI design
+- Showcases my projects, skills, and experience
 
 ---
 
-## 💡 Technical Skills  
+### 💼 Experience
 
-**Front-End:**  
-![Next.js](https://img.shields.io/badge/-Next.js-black?logo=next.js) 
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?logo=vue.js&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) 
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white)  
+**System Rollout & Data Hygiene – Unilever Cambodia**
+- Supported digital system rollout and adoption.
+- Assisted users with system operations and troubleshooting.
+- Worked with operational data and data quality activities.
 
-**Back-End:**  
-![Laravel](https://img.shields.io/badge/-Laravel-F55247?logo=laravel&logoColor=white) 
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black)  
+**Front-End Developer Intern – Vectorasoft**
+- Developed front-end components using Next.js and Vue.js.
+- Designed user interfaces and improved UX.
+- Built responsive web interfaces.
 
-**UI/UX Design:**  
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white) 
-![Adobe Illustrator](https://img.shields.io/badge/-Illustrator-FF9A00?logo=adobeillustrator&logoColor=white) 
-![Photoshop](https://img.shields.io/badge/-Photoshop-31A8FF?logo=adobephotoshop&logoColor=white)  
+### 🤝 Connect With Me
 
-**Databases:**  
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white) 
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)  
+- 🌐 Portfolio: [Visit My Portfolio]([https://portfolio-sopheak-2026-o51lbdgxz.vercel.app/](https://somart-sopheak-portfolio.vercel.app/))
+- 💻 GitHub: [@somart-sopheak](https://github.com/somart-sopheak)
 
 ---
 
-## 👨‍💻 Work Experience  
-**Intern - Vectorasoft (April 2 - July 7, 2025)**  
-- Developed front-end components using Next.js and Vue.js  
-- Designed UX/UI for web applications, improving usability and visual appeal  
-- Collaborated with developers to enhance performance  
+⭐ *"Keep learning, keep building, and keep growing."*
 
----
-
-## 📜 Certificates  
-- 📘 App Development (Flutter) – Online Course  
-- 🖥️ Back-End Development (Laravel) – Online Course  
-- 🌐 Front-End Web Development – Online Course  
-- 🎨 Design Skills – Addbook Computer Centre  
-
----
-
-## 🛠️ Projects  
-- 🛒 **E-commerce App** – Flutter  
-- 🎬 **Movie App** – Flutter  
-- 🏦 **Bank App** – Flutter  
-- 🏪 **Mart Management System** – Laravel + MySQL  
-- 🍽️ **Restaurant Food Web App** – Next.js  
-- 🏢 **Mall Location Management System** – Python + UI  
-- 📚 **Library Digital (Norton University)** – Vue + Laravel  
-- 📂 **Documents Management System** – Next.js  
-
----
-
-
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=somart-sopheak&show_icons=true&theme=tokyonight" alt="Somart's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=somart-sopheak&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+</div>
